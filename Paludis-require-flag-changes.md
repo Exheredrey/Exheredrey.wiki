@@ -29,4 +29,4 @@ x11-libs/qtbase:5::x11[=5.14.1] -sql
 ---
 
 Documentation: https://paludis.exherbo.org/configuration/use.html<br>
-Real-life example: https://gitlab.exherbo.org/kreyren/marty/blob/dreamon-x86_64-exherbo-gnu/options.conf
+Real-life example: https://gitlab.exherbo.org/kreyren/marty/blob/dreamon-x86_64-exherbo-gnu/options.conf#L43
