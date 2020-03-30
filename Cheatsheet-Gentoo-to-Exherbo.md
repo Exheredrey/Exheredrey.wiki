@@ -6,4 +6,4 @@
 | Search packages | `emerge -S [expression]` | for complex regex `cave search [syntax]` else `cave show [category/package]` |
 | Output installed packages | `eix-installed -a` | `cave print-ids -m */*::/` |
 | Upgrade the system | `emerge -avuDNj @world` | `cave resolve world -c` |
-| Reinstall all packages | `emerge -NuDe @world` | `cave resolve world -e` |
+| Reinstall all packages | `emerge -NuDe @world` | `cave resolve world -ex` |
