@@ -6,4 +6,6 @@
 | Search packages | `emerge -S [expression]` | for complex regex `cave search [syntax]` else `cave show [category/package]` |
 | Output installed packages | `eix-installed -a` | `cave print-ids -m */*::/` |
 | Upgrade the system | `emerge -avuDNj @world` | `cave resolve world -c` |
-| Reinstall all packages | `emerge -NuDe @world` | `cave resolve world -ex` |
+| Reinstall all packages | `emerge -NuDe @world` | `cave resolve world -e` |
+
+Note that paludis only generates metadata by default, you need to add `-x` for it to process the request i.e `cave resolve world -cx` will process world set.
